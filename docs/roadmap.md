@@ -10,7 +10,7 @@
 - [x] Configure .gitignore.
 - [x] Configure Python and CUDA environment.
 - [x] Finalize project documentation.
-- [ ] Connect repository to GitHub.
+- [x] Connect repository to GitHub.
 - [ ] Select and download datasets.
 - [ ] Inspect and document dataset characteristics.
 
