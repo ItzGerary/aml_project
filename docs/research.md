@@ -173,6 +173,7 @@ Continual learning:
 
 - Backbone: ResNet-18.
 - Input resolution: 128 x 128.
+- Resize images while preserving aspect ratio, then pad to the target resolution.
 - Input channels: 3.
 - Embedding dimension: 512.
 - Optimizer: AdamW.
