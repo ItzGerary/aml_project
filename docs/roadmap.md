@@ -11,8 +11,8 @@
 - [x] Configure Python and CUDA environment.
 - [x] Finalize project documentation.
 - [x] Connect repository to GitHub.
-- [ ] Select and download datasets.
-- [ ] Inspect and document dataset characteristics.
+- [X] Select and download datasets.
+- [X] Inspect and document dataset characteristics.
 
 ### Day 2 - Dataset Pipeline
 
