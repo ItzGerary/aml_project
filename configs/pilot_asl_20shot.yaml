@@ -1,0 +1,33 @@
+dataset: asl
+
+initialization: imagenet
+
+seed: 42
+
+shots: 20
+
+sampling_seed: 42
+
+image_size: 128
+
+batch_size: 32
+
+num_workers: 2
+
+augment: true
+
+deterministic: true
+
+pin_memory: true
+
+epochs: 5
+
+scratch_lr: 0.001
+
+encoder_lr: 0.0001
+
+head_lr: 0.001
+
+weight_decay: 0.0001
+
+device: cuda
