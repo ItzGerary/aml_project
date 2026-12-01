@@ -43,6 +43,8 @@ class ExperimentConfig:
 
     epochs: int = 5
 
+    patience: int = 10
+
     scratch_lr: float = 1e-3
 
     encoder_lr: float = 1e-4
@@ -96,7 +98,7 @@ class ExperimentConfig:
                 "Primary experiments require 128-pixel inputs."
             )
 
-        for name in ("batch_size", "epochs"):
+        for name in ("batch_size", "epochs", "patience"):
 
             value = getattr(self, name)
 
