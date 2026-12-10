@@ -49,6 +49,39 @@ language-specific classification heads.
 
 Different sign languages retain independent label spaces.
 
+## Start here: experiments in Jupyter
+
+Use the existing VM environment and datasets. From the repository root:
+
+    conda activate aml_project
+    python -m pip install jupyterlab ipykernel
+    python -m jupyter lab
+
+Open [E1 independent training](notebooks/E1_independent_training.ipynb).
+Edit the hyperparameter cell and run all cells from a fresh kernel.
+Use the default ASL 20-shot run to verify the workflow before launching
+larger experiments. The default configuration matches the historical pilot.
+
+For E2, first train a full-data source model in E1 (shots and sampling_seed
+both None), then open [E2 cross-language transfer](notebooks/E2_cross_language_transfer.ipynb)
+and set the source checkpoint, target language and freeze option.
+The target training subset and validation partition remain fixed.
+Fine-tuning uses separate encoder and classifier learning rates; control for
+optimizer-policy differences when comparing with scratch baselines.
+
+The notebooks use the same validated dataset, model, metrics, and checkpoint
+implementations as the command-line runner. No new data preparation is needed.
+Do not rerun dataset cleaning or partition generation for routine experiments.
+The test partition is deliberately not loaded by either notebook.
+
+Results: E1 writes to outputs/runs/ and E2 to outputs/transfer_runs/.
+Each run saves configuration, metadata, history, best model, summary and curves.
+Keep the existing scripts for audit, reproducibility, and command-line use;
+they are not required for everyday notebook execution.
+
+E3-E6 remain research tasks, not completed experimental implementations.
+See [workflow and file reference](docs/notebook_workflow.md).
+
 ## Project Structure
 
     aml_project/
