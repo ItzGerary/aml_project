@@ -1,5 +1,5 @@
 dataset,median_width,median_height,grayscale_fraction,mean_brightness,std_brightness
-asl,97,150,0.0,102.01,26.4
-arsl,64,64,1.0,176.51,34.08
-lsm,360,360,0.0,116.25,4.01
-lse,192,192,0.0,136.7,24.67
+asl,99,151,0.0,105.63,28.54
+arsl,64,64,1.0,176.19,32.53
+lsm,360,360,0.0,115.81,4.31
+lse,192,192,0.0,137.92,22.89
