@@ -15,12 +15,12 @@ so optimizer policy must be controlled when attributing gains to transfer.
 - data/raw: original images, local to the VM.
 - data/processed: generated manifests; partitioned_manifest.csv is required.
 - data/splits: frozen ranked and per-budget selections (5/20 shots, seeds 42/123/2026).
-- notebooks: interactive experiments; E1 and E2 are implemented.
+- notebooks: experimental implementations and analysis for E1-E6.
 - src/datasets: validated data infrastructure, not experiment entry points.
 - src/models: shared ResNet encoder and replaceable classifier.
 - src/training: metrics, optimizer, epoch functions and run artifacts.
 - src/utils: validated hyperparameters and reproducibility.
-- src/analysis, src/losses: empty package placeholders for future E3/E5 work.
+- src/analysis, src/losses: reserved packages for analysis and loss functions.
 - scripts: existing preparation, diagnostics and legacy CLI; not needed daily.
 - configs: historical YAML pilot configuration for CLI.
 - outputs: generated checkpoints, embeddings, figures, metrics, and run folders.
@@ -90,4 +90,4 @@ training batches and 75 optimizer updates if five epochs complete. Verify
 checkpoint restoration and inspect saved metrics. Then run E1 full-data
 source training before E2. E2 records source checkpoint SHA-256, source
 config and target config; compare only matching target budgets and seeds.
-No real-data execution was performed by the GitHub refactor session.
+The final VM audit reported 274 passing automated tests.

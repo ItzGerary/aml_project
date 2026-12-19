@@ -1,3 +1,5 @@
+> **Historical documentation:** This document records the initial planning or dataset inspection stage. Some proposed steps and status checklists predate the final experiments. See the main README and experiment notebooks for the submission workflow.
+
 # Arabic Sign Language Dataset (ArSL)
 
 ## 1. Dataset Information

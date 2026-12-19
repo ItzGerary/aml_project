@@ -102,3 +102,16 @@ Thumbs.db
 *.swp
 
 outputs/transfer_runs/
+
+# ==============================
+# E5 experimental artifacts
+# ==============================
+outputs/runs_e5/*/*
+!outputs/runs_e5/*/config.json
+!outputs/runs_e5/*/history.json
+!outputs/runs_e5/*/summary.json
+
+outputs/runs_e5_layers/*/*
+!outputs/runs_e5_layers/*/config.json
+!outputs/runs_e5_layers/*/history.json
+!outputs/runs_e5_layers/*/summary.json
