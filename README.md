@@ -99,8 +99,4 @@ python -m pytest tests/ -q
 The final VM audit reported 274 passing tests and no broken requirements. This verifies the tested infrastructure, not independent end-to-end execution of every notebook.
 
 ## Additional documentation
-
-- [Notebook workflow](docs/notebook_workflow.md)
-- [Research specification](docs/research.md)
-- [Development roadmap (historical)](docs/roadmap.md)
 - [Model architecture](docs/models/resnet18.md)
